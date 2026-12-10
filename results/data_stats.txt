@@ -1,0 +1,5 @@
+products: 1624
+duplicate pairs: 399 (12 within one shop)
+MSMP+: 4029 model words, 2014 hash functions
+MSMP+U: 4887 model words, 2444 hash functions
+cross-shop duplicate pairs that the published TMWM conflict rule labels as different: 195 of 387
