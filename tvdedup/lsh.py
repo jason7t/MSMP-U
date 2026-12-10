@@ -1,4 +1,4 @@
-"""Min-hashing and Locality-Sensitive Hashing, implemented from scratch (Sect. 3.3).
+"""Min-hashing and Locality-Sensitive Hashing, implemented from scratch.
 
   * Signatures: k min-hashes with random hash functions h(x) = (a + b x) mod p, p a prime larger
     than the vector size, which simulate row permutations. k = 50% of the binary vector size.
