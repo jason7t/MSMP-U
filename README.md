@@ -25,7 +25,7 @@ of comparisons. The modelID is only used to check the results.
    ```
 2. Download the data from https://personal.eur.nl/frasincar/datasets/TVs-all-merged.zip and put
    `TVs-all-merged.json` (or the zip) in the `data/` folder.
-3. Run the experiment (about 12 minutes):
+3. Run the experiment:
    ```bash
    python main.py
    ```
